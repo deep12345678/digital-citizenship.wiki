@@ -4,6 +4,9 @@ Digital citizenship can be defined as the norms of appropriate, responsible beha
 
 Digital Citizenship is a concept which helps teachers, technology leaders and parents to understand what students/children/technology users should know to use technology appropriately. Digital Citizenship is more than just a teaching tool; it is a way to prepare students/technology users for a society full of technology. Digital citizenship is the norms of appropriate, responsible technology use.  Too often we are seeing students as well as adults misusing and abusing technology but not sure what to do. The issue is more than what the users do not know but what is considered appropriate technology usage. 
 
+
+![](http://www.marietta-city.org/cms/lib07/GA01903590/Centricity/Domain/267/digital%20citizenship.jpg)
+
 1.   Digital Access:   full electronic participation in society. Technology users need to be aware that not everyone has the same opportunities when it comes to technology.  Working toward equal digital rights and supporting electronic access is the starting point of Digital Citizenship. Digital exclusion makes it difficult to grow as a society increasingly using these tools. Helping to provide and expand access to technology should be goal of all digital citizens.  Users need to keep in mind that there are some that may have limited access, so other resources may need to be provided.  To become productive citizens, we need to be committed to make sure that no one is denied digital access.
 
 2.   Digital Commerce:   electronic buying and selling of goods. 
